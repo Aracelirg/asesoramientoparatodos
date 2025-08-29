@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Asesor Financiero Murcia</title>
+
+    <style>
+        :root {
+            --azul: #004080; /* azul principal */
+            --negro: #000000; /* negro */
+            --blanco: #ffffff; /* blanco */
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: var(--blanco);
+            color: var(--negro);
+        }
+
+        header {
+            background-color: var(--azul);
+            color: var(--blanco);
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: var(--blanco);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            background-color: var(--azul);
+            color: var(--blanco);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background-color: var(--negro);
+            color: var(--blanco);
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background-color: #222222;
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h3 {
+            color: var(--azul);
+            margin-bottom: 15px;
+            border-bottom: 3px solid var(--azul);
+            padding-bottom: 5px;
+            display: inline-block;
+        }
+
+        footer {
+            background-color: var(--negro);
+            color: var(--blanco);
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        .faq-item {
+            margin-bottom: 15px;
+        }
+
+        .faq-item button {
+            background-color: var(--azul);
+            color: var(--blanco);
+            padding: 10px;
+            width: 100%;
+            text-align: left;
+            border: none;
+            font-size: 16px;
+        }
+
+        .faq-item .answer {
+            display: none;
+            padding: 10px;
+            background-color: #f5f5f5;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        .hero, .post, .faq-item {
+            animation: fadeIn 2s ease-in;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabecera -->
+    <header>
+        <h1>Asesor Financiero Murcia</h1>
+        <nav>
+            <a href="javascript:void(0)" onclick="changeLanguage('es')">ES</a> | 
+            <a href="javascript:void(0)" onclick="changeLanguage('pt')">PT</a> | 
+            <a href="javascript:void(0)" onclick="changeLanguage('en')">EN</a> | 
+            <a href="javascript:void(0)" onclick="changeLanguage('it')">IT</a> | 
+            <a href="javascript:void(0)" onclick="changeLanguage('uk')">UA</a>
+        </nav>
+    </header>
+
+    <!-- Sección principal -->
+    <section class="hero">
+        <h2>Tu asesor financiero de confianza en Murcia</h2>
+        <p>Te ayudamos a planificar y gestionar tu economía personal para alcanzar tus objetivos financieros.</p>
+        <button class="btn" onclick="document.getElementById('contacto').scrollIntoView({behavior:'smooth'})">Contáctanos</button>
+    </section>
+
+    <main>
+        <!-- Servicios -->
+        <section id="servicios">
+            <h3>Servicios</h3>
+            <p>Ofrecemos asesoramiento personalizado en:</p>
+            <ul>
+                <li>Planificación financiera</li>
+                <li>Inversiones y ahorro</li>
+                <li>Seguros y protección</li>
+                <li>Gestión de patrimonio</li>
+            </ul>
+        </section>
+
+        <!-- Sobre Nosotros -->
+        <section id="nosotros">
+            <h3>Sobre Nosotros</h3>
+            <p>Somos un equipo de asesores financieros con años de experiencia en Murcia, comprometidos con la transparencia y el éxito de nuestros clientes.</p>
+        </section>
+
+        <!-- Blog -->
+        <section id="blog">
+            <h3>Blog</h3>
+            <article class="post">
+                <h4>Cómo mejorar tu salud financiera</h4>
+                <p>En este artículo te explicamos las mejores estrategias para mejorar tus finanzas personales...</p>
+                <a href="#">Leer más</a>
+            </article>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq">
+            <h3>Preguntas Frecuentes</h3>
+            <div class="faq-item">
+                <button onclick="toggleFAQ(this)">¿Qué es un asesor financiero?</button>
+                <div class="answer">
+                    <p>Un asesor financiero te ayuda a planificar tu futuro económico...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto">
+            <h3>Contacto</h3>
+            <form action="https://formspree.io/f/xyour_form_id" method="POST">
+                <label for="nombre">Nombre:</label><br />
+                <input type="text" id="nombre" name="nombre" required style="width: 100%; padding: 8px; margin-bottom: 10px;" /><br />
+
+                <label for="email">Email:</label><br />
+                <input type="email" id="email" name="email" required style="width: 100%; padding: 8px; margin-bottom: 10px;" /><br />
+
+                <label for="mensaje">Mensaje:</label><br />
+                <textarea id="mensaje" name="mensaje" required style="width: 100%; padding: 8px; margin-bottom: 10px;"></textarea><br />
+
+                <button type="submit" class="btn">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2025 Asesor Financiero Murcia. Todos los derechos reservados.
+    </footer>
+
+    <script>
+        const translations = {
+            es: {
+                title: "Asesor Financiero Murcia",
+                description: "Te ayudamos a planificar y gestionar tu economía personal.",
+                servicesTitle: "Servicios",
+                servicesList: ["Planificación financiera", "Inversiones y ahorro", "Seguros y protección", "Gestión de patrimonio"],
+                aboutUs: "Somos un equipo de asesores financieros en Murcia.",
+                contactText: "¿Quieres mejorar tu salud financiera? Escríbenos.",
+            },
+            pt: {
+                title: "Consultor Financeiro Murcia",
+                description: "Ajudamos você a planejar e gerenciar sua economia pessoal.",
+                servicesTitle: "Serviços",
+                servicesList: ["Planejamento financeiro", "Investimentos e poupança", "Seguros e proteção", "Gestão de patrimônio"],
+                aboutUs: "Somos uma equipe de consultores financeiros em Murcia.",
+                contactText: "Quer melhorar sua saúde financeira? Escreva-nos.",
+            },
+            en: {
+                title: "Financial Advisor Murcia",
+                description: "We help you plan and manage your personal finances.",
+                servicesTitle: "Services",
+                servicesList: ["Financial Planning", "Investments & Savings", "Insurance & Protection", "Wealth Management"],
+                aboutUs: "We are a team of financial advisors in Murcia.",
+                contactText: "Want to improve your financial health? Write to us.",
+            },
+            it: {
+                title: "Consulente Finanziario Murcia",
+                description: "Ti aiutiamo a pianificare e gestire la tua economia personale.",
+                servicesTitle: "Servizi",
+                servicesList: ["Pianificazione finanziaria", "Investimenti e risparmi", "Assicurazioni e protezione", "Gestione del patrimonio"],
+                aboutUs: "Siamo un team di consulenti finanziari a Murcia.",
+                contactText: "Vuoi migliorare la tua salute finanziaria? Scrivici.",
+            },
+            uk: {
+                title: "Фінансовий консультант Мурсія",
+                description: "Ми допомагаємо вам планувати та управляти особистими фінансами.",
+                servicesTitle: "Послуги",
+                servicesList: ["Фінансове планування", "Інвестиції та заощадження", "Страхування та захист", "Управління майном"],
+                aboutUs: "Ми команда фінансових консультантів в Мурсії.",
+                contactText: "Хочете покращити своє фінансове здоров’я? Напишіть нам.",
+            },
+        };
+
+        function changeLanguage(lang) {
+            document.querySelector('title').textContent = translations[lang].title;
+            document.querySelector('.hero p').textContent = translations[lang].description;
+            document.querySelector('#servicios h3').textContent = translations[lang].servicesTitle;
+            document.querySelector('#nosotros h3').textContent = translations[lang].aboutUs;
+            document.querySelector('#contacto p').textContent = translations[lang].contactText;
+            
+            const serviceList = document.querySelector('#servicios ul');
+            serviceList.innerHTML = '';
+            translations[lang].servicesList.forEach(service => {
+                const li = document.createElement('li');
+                li.textContent = service;
+                serviceList.appendChild(li);
+            });
+        }
+
+        function toggleFAQ(button) {
+            const answer = button.nextElementSibling;
+            answer.style.display = answer.style.display === "block" ? "none" : "block";
+        }
+    </script>
+
+</body>
+</html>
